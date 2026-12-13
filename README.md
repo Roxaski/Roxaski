@@ -18,4 +18,4 @@ All feedback is welcome, whether it be positive or constructive. I feel that's h
 
 # Currently Learning
 
-[![My Skills](https://skillicons.dev/icons?i=js,expressjs)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js)](https://skillicons.dev)
